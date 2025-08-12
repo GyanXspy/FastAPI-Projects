@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsAnalyst Pro - AI-Powered Trading Insights</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-chart-line"></i>
+                <span>NewsAnalyst Pro</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#analyzer" class="nav-link">Analyzer</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">AI-Powered News Analysis for Smart Trading</h1>
+                <p class="hero-subtitle">Get instant market insights and trading recommendations from real-time news analysis</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToAnalyzer()">
+                        <i class="fas fa-rocket"></i>
+                        Start Analysis
+                    </button>
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-play"></i>
+                        Watch Demo
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="chart-container">
+                    <canvas id="heroChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose NewsAnalyst Pro?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Powered Analysis</h3>
+                    <p>Advanced machine learning algorithms analyze thousands of news articles to extract actionable trading insights</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Real-Time Updates</h3>
+                    <p>Get instant notifications and analysis as market-moving news breaks across global financial markets</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Risk Assessment</h3>
+                    <p>Comprehensive risk analysis with confidence scores to help you make informed trading decisions</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Market Sentiment</h3>
+                    <p>Track market sentiment trends and identify potential opportunities before they become mainstream</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Analyzer Section -->
+    <section id="analyzer" class="analyzer">
+        <div class="container">
+            <h2 class="section-title">News Analyzer</h2>
+            <div class="analyzer-container">
+                <div class="analyzer-form">
+                    <div class="form-group">
+                        <label for="searchQuery">Enter Stock Symbol or Company Name</label>
+                        <input type="text" id="searchQuery" placeholder="e.g., AAPL, Tesla, Bitcoin" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="maxArticles">Number of Articles</label>
+                        <select id="maxArticles" class="form-select">
+                            <option value="3">3 Articles</option>
+                            <option value="5" selected>5 Articles</option>
+                            <option value="10">10 Articles</option>
+                        </select>
+                    </div>
+                    <button id="analyzeBtn" class="btn btn-primary btn-large">
+                        <i class="fas fa-search"></i>
+                        Analyze News
+                    </button>
+                </div>
+                
+                <div id="loadingSpinner" class="loading-spinner" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Analyzing news articles...</p>
+                </div>
+
+                <div id="analysisResults" class="analysis-results" style="display: none;">
+                    <!-- Results will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NewsAnalyst Pro</h3>
+                    <p>Empowering traders with AI-driven news analysis and market insights.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#analyzer">Analyzer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@newsanalystpro.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NewsAnalyst Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
